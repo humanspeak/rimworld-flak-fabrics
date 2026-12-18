@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Only convert fixed cloth costs. Retain the plating, components and armor ratings. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[costList/Cloth="50" and (defName="Apparel_FlakJacket" or defName="GT_AlphaPoly_Apparel_FlakJacket" or defName="GT_BetaPoly_Apparel_FlakJacket" or defName="Apparel_FlakVest" or defName="GT_AlphaPoly_Apparel_FlakVest" or defName="GT_BetaPoly_Apparel_FlakVest" or defName="Apparel_FlakPants" or defName="GT_AlphaPoly_Apparel_FlakPants" or defName="GT_BetaPoly_Apparel_FlakPants") and not(stuffCategories) and not(costStuffCount)]</xpath>
+    <value><costStuffCount>50</costStuffCount></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[costList/Cloth="30" and (defName="Apparel_FlakJacket" or defName="GT_AlphaPoly_Apparel_FlakJacket" or defName="GT_BetaPoly_Apparel_FlakJacket" or defName="Apparel_FlakVest" or defName="GT_AlphaPoly_Apparel_FlakVest" or defName="GT_BetaPoly_Apparel_FlakVest" or defName="Apparel_FlakPants" or defName="GT_AlphaPoly_Apparel_FlakPants" or defName="GT_BetaPoly_Apparel_FlakPants") and not(stuffCategories) and not(costStuffCount)]</xpath>
+    <value><costStuffCount>30</costStuffCount></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Apparel_FlakJacket" or defName="GT_AlphaPoly_Apparel_FlakJacket" or defName="GT_BetaPoly_Apparel_FlakJacket" or defName="Apparel_FlakVest" or defName="GT_AlphaPoly_Apparel_FlakVest" or defName="GT_BetaPoly_Apparel_FlakVest" or defName="Apparel_FlakPants" or defName="GT_AlphaPoly_Apparel_FlakPants" or defName="GT_BetaPoly_Apparel_FlakPants"][costList/Cloth=costStuffCount and not(stuffCategories)]/statBases</xpath>
+    <value><StuffEffectMultiplierArmor>0.5</StuffEffectMultiplierArmor><StuffEffectMultiplierInsulation_Cold>0.80</StuffEffectMultiplierInsulation_Cold><StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Apparel_FlakJacket" or defName="GT_AlphaPoly_Apparel_FlakJacket" or defName="GT_BetaPoly_Apparel_FlakJacket" or defName="Apparel_FlakVest" or defName="GT_AlphaPoly_Apparel_FlakVest" or defName="GT_BetaPoly_Apparel_FlakVest" or defName="Apparel_FlakPants" or defName="GT_AlphaPoly_Apparel_FlakPants" or defName="GT_BetaPoly_Apparel_FlakPants"][costList/Cloth=costStuffCount and not(stuffCategories)]/recipeMaker/unfinishedThingDef</xpath>
+    <value><unfinishedThingDef>UnfinishedApparel</unfinishedThingDef></value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="Apparel_FlakJacket" or defName="GT_AlphaPoly_Apparel_FlakJacket" or defName="GT_BetaPoly_Apparel_FlakJacket" or defName="Apparel_FlakVest" or defName="GT_AlphaPoly_Apparel_FlakVest" or defName="GT_BetaPoly_Apparel_FlakVest" or defName="Apparel_FlakPants" or defName="GT_AlphaPoly_Apparel_FlakPants" or defName="GT_BetaPoly_Apparel_FlakPants"][costList/Cloth=costStuffCount and not(stuffCategories)]/colorGenerator</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Apparel_FlakJacket" or defName="GT_AlphaPoly_Apparel_FlakJacket" or defName="GT_BetaPoly_Apparel_FlakJacket" or defName="Apparel_FlakVest" or defName="GT_AlphaPoly_Apparel_FlakVest" or defName="GT_BetaPoly_Apparel_FlakVest" or defName="Apparel_FlakPants" or defName="GT_AlphaPoly_Apparel_FlakPants" or defName="GT_BetaPoly_Apparel_FlakPants"][costList/Cloth=costStuffCount and not(stuffCategories)]</xpath>
+    <value><stuffCategories><li>Fabric</li><li>Leathery</li></stuffCategories></value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="Apparel_FlakJacket" or defName="GT_AlphaPoly_Apparel_FlakJacket" or defName="GT_BetaPoly_Apparel_FlakJacket" or defName="Apparel_FlakVest" or defName="GT_AlphaPoly_Apparel_FlakVest" or defName="GT_BetaPoly_Apparel_FlakVest" or defName="Apparel_FlakPants" or defName="GT_AlphaPoly_Apparel_FlakPants" or defName="GT_BetaPoly_Apparel_FlakPants"][costList/Cloth=costStuffCount and stuffCategories/li="Fabric"]/costList/Cloth</xpath>
+  </Operation>
+</Patch>

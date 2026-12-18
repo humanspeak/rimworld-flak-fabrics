@@ -1,0 +1,20 @@
+<ModMetaData>
+  <name>Flak Fabrics Expanded</name>
+  <author>humanspeak (1.7), TheGoofyOne</author>
+  <packageId>humanspeak.flakfabricsexpanded</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <forceLoadAfter>
+    <li>humanspeak.glittertechexpanded</li>
+  </forceLoadAfter>
+  <description>Choose fabric or leather for flak jackets, vests and pants. When Glitter Tech Expanded is active, the fabric filter works alongside the steel, Alpha-poly and Beta-poly plating choices.
+
+Original mod by larSyn, maintained by TheGoofyOne.
+Based on https://steamcommunity.com/sharedfiles/filedetails/?id=2016357794
+
+Enable only one version of this mod.</description>
+  <incompatibleWith>
+    <li>thegoofyone.flakfabrics</li>
+  </incompatibleWith>
+</ModMetaData>
